@@ -1,0 +1,15 @@
+# папки с результатами скачивания
+downloads/
+*.mp3
+
+# python-мусор
+__pycache__/
+*.pyc
+
+# окружение venv
+.venv/
+.env/
+
+# системные файлы
+.DS_Store
+Thumbs.db
